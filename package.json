@@ -1,0 +1,27 @@
+{
+  "name": "liberty-recovery-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "touch dist/.nojekyll && gh-pages -d dist --dotfiles --no-history"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "chart.js": "^4.5.1",
+    "gh-pages": "^6.3.0",
+    "lucide-react": "^0.577.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-router-dom": "^7.13.1",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.3.1"
+  }
+}
